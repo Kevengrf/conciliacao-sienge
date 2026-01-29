@@ -1,0 +1,29 @@
+# GUIA DE INSTALAÇÃO - MÁQUINA WINDOWS (Vitória)
+
+Para que o robô funcione no computador dela, siga estes passos apenas **uma vez**:
+
+## 1. Instalar Python (Obrigatório)
+*   Baixe o Python no site oficial: https://www.python.org/downloads/
+*   **MUITO IMPORTANTE**: Na tela de instalação, MARQUE a caixinha:
+    `[x] Add Python to PATH`  (Adicionar Python ao PATH)
+*   Clique em "Install Now".
+
+## 2. Preparar a Pasta
+1.  Copie a pasta `conciliacao` inteira para a Área de Trabalho dela.
+2.  Abra a pasta.
+3.  Edite o arquivo `.env` (pode abrir com Bloco de Notas) e coloque a SENHA e USUÁRIO dela corretos.
+
+## 3. Primeira Execução
+1.  Dê dois cliques no arquivo `run.bat`.
+2.  Na primeira vez, ele vai demorar um pouco (pode levar uns 2-5 minutos) pois estará baixando as ferramentas necessárias (Playwright e bibliotecas) automaticamente.
+3.  Se aparecer uma janela do Firewall do Windows, clique em "Permitir Acesso".
+
+## 4. Uso Diário
+1.  Ela salva o arquivo do banco `.ofx` dentro dessa pasta.
+2.  Clica duas vezes em `run.bat`.
+3.  Pronto!
+
+---
+**Problemas Comuns:**
+- Se o `run.bat` fechar imediatamente sem mensagem, provavelmente o Python não foi instalado com a opção "Add to PATH" marcada.
+- Se der erro de "browser not found", verifique se tem internet na primeira execução para ele baixar o navegador interno.

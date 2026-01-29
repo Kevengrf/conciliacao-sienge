@@ -1,0 +1,104 @@
+RESUMO GERAL DE CONTAS (ATUALIZADO)
+=====================================
+Fonte: Imagens fornecidas pelo usuário.
+
+SANTANDER (Final 1300...)
+-------------------------
+13002539-4 : Edf. Versatti
+13002550-7 : Matriz Santander
+13003203-9 : Dumont Garden
+13003216-3 : Bonito
+13003544-1 : DG Plano Empresarial
+
+CAIXA ECONÔMICA FEDERAL
+-----------------------
+AG MARICA:
+- 575140047-6 : CC Ag Marica
+- 577259436-9 : CC Musica (Maricá?)
+
+CASA HABITA:
+- 577346945-2 : CC Casa Habita
+
+CURADO:
+- 577347006-0 : CC Curado
+- 577347294-1 : Curado CT Pass III
+- 578597975-2 : Curado CT Pass II
+- 721787177-9 : Poupança Curado III
+- 744866141-9 : Poupança Curado
+
+MATRIZ / ADM:
+- 577346682-8 : CC Matriz
+- 577346845-6 : CC Matriz Folha Pag
+- 775920934-8 : Poupança Matriz
+- 575640853-0 : CC Sta Cruz Capi.
+- 576967063-7 : CC Carpina Far
+- 580063248-7 : HGB ADM
+
+BOA VIAGEM:
+- 577347025-6 : CC Like Club Boa Viagem
+- 578597661-3 : Like Boa Viagem CT Pass
+- 721919488-0 : Poupança Like Boa Viagem
+- 578597894-2 : CC Urbn Boa Viagem
+
+STA CRUZ / TORRES CAPIBARIBE:
+- 716742956-3 : Poupança Sta Cruz Cap
+- 721920145-2 : Poupança Sta Cruz Cap (II)
+- 577346829-4 : CC Torres Cap. 1
+- 577346855-3 : CC Torres Cap. 2
+- 578598623-6 : Torres Cap 2 CT Pass I
+- 578598629-5 : Torres Cap 2 CT Pass II
+- 775915912-0 : Poupança Torres Cap 2 I
+- 775915936-7 : Poupança Torres Cap 2 II
+
+CAXANGÁ:
+- 577346883-9 : CC Caxangá 1
+- 577346972-0 : CC Caxangá 2
+- 578597554-4 : Cax 1 CT Pass
+- 578597598-6 : Cax 2 CT Pass
+- 738956377-0 : Poupança Cax 2
+- 738972252-6 : Poupança Cax 1
+
+CABO:
+- 577312559-1 : CC Cabo
+- 577347002-7 : CC Folha Pag Cabo
+- 574996313-2 : CC Cabo 2
+- 578448817-8 : Cabo CT Pass I
+- 578448829-1 : Cabo CT Pass II
+- 739147093-8 : Poupança Cabo
+
+BARRO:
+- 577347007-8 : CC Barro
+- 578597817-9 : Barro CT Pass
+- 750808123-5 : Poupança Barro
+- 572462375-3 : Like Barro II
+
+MUMBECA:
+- 575662643-0 : CC Mumbeca II
+- 576700465-6 : Mumbeca CT Pass
+- 577347162-7 : CC Mumbeca
+- 729959728-5 : Poupança Mumbeca
+
+VIVER BEM:
+- 577610794-2 : CC Viver Bem Ipojuca
+- 576710636-0 : Viver Bem I Caiara (Maria Elvira)
+- 576710568-1 : Viver Bem II Caiara (Maria Felipa)
+- 572461749-4 : Viver Bem III Sta Cruz Capibaribe
+- 572461616-1 : Viver Bem IV Paulista
+- 572461075-9 : Viver Bem V Peixinhos
+- 572460908-4 : Viver Bem VI Presente de Deus
+- 572460823-1 : Viver Bem VII Onilda Romao
+- 576710102-3 : CC Falcões
+
+OUTROS / INVESTIMENTOS:
+- 775919302-6 : Poupança Timbauba
+- 577238718-5 : CC Itapecerica
+- 577347129-5 : CC Tacaimbo
+- 573634763-2 : Pina Concept SPE Ltda
+- 577347141-4 : CC Like Club Boa Vista
+- 575663327-4 : CT Pass Like Club Boa Vista
+- 580062917-6 : CC Cons Aeronautica
+- 577163375-1 : Associação Energia Solar
+- 578597895-0 : Parque Solar
+- 578598473-0 : HB Investimento
+
+Nota: Use Ctrl+F neste arquivo para buscar o número da conta do OFX e identificar a qual obra ela pertence.

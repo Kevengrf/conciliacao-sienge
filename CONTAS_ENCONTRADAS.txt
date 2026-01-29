@@ -1,0 +1,22 @@
+LISTA DE CONTAS ENCONTRADAS NO SIENGE
+=====================================
+Use estes IDs para preencher o arquivo .env (SIENGE_COMPANY_ID e SIENGE_ACCOUNT_ID)
+
+EMPRESA: CONSTRUTORA BAPTISTA LEAL LTDA - SCP VILLA CAXANGA (ID: 3792)
+  - Banco: Caixa Econômica Federal
+    Conta: 03564-0 (Investimento) -> ACCOUNT_ID: 03564-0 ?? (API retornouAccountNumber: 03564-0. Pode ser que o ID interno seja outro, para endpoints de extrato. Mas vamos usar o que temos).
+    NOTA: A API checking-accounts retornou esses dados. O endpoint accounts-statements pode exigir o ID numérico sequencial (ex: 123) ou o numero da conta string.
+    
+    * Conta: CEF - 03564-0-APLIC OP. 5948 (CTA PASS) | Agencia: 000046 | Conta: 03564-0
+
+EMPRESA: RESIDENCIAL CABO SPE LTDA (ID: 8)
+  - Banco: Caixa Econômica Federal
+    * Conta: CEF - 003934-3 - CC SPE CABO - AG. CABO | Agencia: 000559 | Conta: 03934-3
+    * Conta: CEF 4141-0 FIC GIRO RF REF DI LP | Agencia: 000559 | Conta: 04141-0
+
+EMPRESA: CONSTRUTORA BAPTISTA LEAL LTDA. (ID: 6)
+  - Banco: Banco Santander
+    * Conta: STD 0450-7 APLIC CONTAMAX (BENFICA PASS) | Agencia: 004500 | Conta: 0450-7
+    * Conta: STD 2484-3 C/C EDF. BENFICA | Agencia: 004500 | Conta: 13002484-3
+
+... (Lista completa pode ser vista rodando validate_creds.py novamente se precisar)

@@ -1,0 +1,5 @@
+requests
+ofxparse
+playwright
+python-dotenv
+pytest
